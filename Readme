@@ -1,0 +1,29 @@
+# Scalar Processor in Verilog
+
+## Overview
+This project implements a basic single-cycle scalar processor in Verilog with instruction decoding, a register file, and an ALU. The processor executes arithmetic and logical operations and was verified using simulation.
+
+## Features
+- 32-bit instruction format  
+- 8 general-purpose registers  
+- ALU operations: ADD, SUB, MUL, AND, OR  
+- Single-cycle execution  
+
+## How to Run
+Compile:
+iverilog -o sim/out rtl/*.v tb/tb.v
+
+Run:
+vvp sim/out
+
+View waveform:
+gtkwave sim.vcd
+
+## Results
+Verified operations:
+- ADD → R2 = 15  
+- SUB → R3 = 5  
+- MUL → R4 = 50  
+
+## Resume Description
+Designed a single-cycle scalar processor in Verilog with instruction decode, register file, and ALU execution. Verified functionality using Icarus Verilog and GTKWave.
